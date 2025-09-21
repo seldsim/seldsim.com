@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agentes virtuales que atienden, convierten y agendan por ti. 24/7. Seldsim.">
+    <title>Seldsim | Automatiza tus contactos. Multiplica tus clientes.</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0B0F19',
+                        accent: '#2EE6C8',
+                        light: '#F3F5F7',
+                    },
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-primary">
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold">Seldsim</div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#impacto" class="hover:text-accent transition">Impacto</a>
+                <a href="#solucion" class="hover:text-accent transition">Solución</a>
+                <a href="#casos" class="hover:text-accent transition">Casos</a>
+                <a href="#proceso" class="hover:text-accent transition">Proceso</a>
+            </nav>
+            <a href="#contacto" class="hidden md:block bg-accent text-white px-6 py-2 rounded-full font-medium hover:bg-opacity-90 transition">Agendar demo</a>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center bg-white">
+        <div class="container mx-auto px-4 py-20 md:py-0">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">Automatiza tus contactos.<br>Multiplica tus clientes.</h1>
+                    <p class="text-xl text-gray-600 mb-8">Agentes virtuales que atienden, convierten y agendan por ti. 24/7.</p>
+                    
+                    <div class="space-y-4 mb-10">
+                        <div class="flex items-center">
+                            <i data-feather="check-circle" class="text-accent mr-3"></i>
+                            <span>Responde en segundos por teléfono, WhatsApp y web</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check-circle" class="text-accent mr-3"></i>
+                            <span>Aumenta conversiones y reduce costos operativos</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check-circle" class="text-accent mr-3"></i>
+                            <span>Integra tu agenda y CRM sin fricción</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contacto" class="bg-accent text-white px-8 py-3 rounded-full font-medium hover:bg-opacity-90 transition text-center">Agendar demo</a>
+                        <a href="#proceso" class="border border-primary px-8 py-3 rounded-full font-medium hover:bg-light transition text-center">Ver cómo funciona</a>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="relative">
+                    <img src="http://static.photos/technology/1024x576/42" alt="Dashboard Seldsim" class="rounded-xl shadow-xl">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-lg">
+                        <div class="flex items-center">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i data-feather="trending-up" class="text-green-500"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm text-gray-500">Conversión</div>
+                                <div class="font-bold text-accent">+30%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impacto Section -->
+    <section id="impacto" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Impacto en tu negocio</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl font-bold text-accent mb-3">+30%</div>
+                    <h3 class="font-semibold mb-2">Conversión desde web</h3>
+                    <p class="text-gray-600">Más leads convertidos en clientes</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl font-bold text-accent mb-3">-50h</div>
+                    <h3 class="font-semibold mb-2">Tareas repetitivas</h3>
+                    <p class="text-gray-600">Mensuales liberadas para tu equipo</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl font-bold text-accent mb-3">24/7</div>
+                    <h3 class="font-semibold mb-2">Atención sin esperas</h3>
+                    <p class="text-gray-600">Nunca pierdas un contacto</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-4xl font-bold text-accent mb-3"><30d</div>
+                    <h3 class="font-semibold mb-2">ROI</h3>
+                    <p class="text-gray-600">Retorno de inversión garantizado</p>
+                </div>
+            </div>
+            
+            <p class="text-center text-gray-500 mt-8">* Valores de referencia. Ajustables según tu sector.</p>
+        </div>
+    </section>
+
+    <!-- Solución Section -->
+    <section id="solucion" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Un agente para cada canal clave</h2>
+                <p class="text-xl text-gray-600" data-aos="fade-up" data-aos-delay="100">En Seldsim creamos agentes digitales que responden en tu lugar y convierten conversaciones en citas.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-light p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-accent bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="phone" class="text-accent"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Agente telefónico</h3>
+                    <p class="text-gray-600">Atiende llamadas, resuelve dudas frecuentes y agenda citas directamente en tu calendario.</p>
+                </div>
+                
+                <div class="bg-light p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-accent bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="message-square" class="text-accent"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Agente de mensajes</h3>
+                    <p class="text-gray-600">Responde al instante por WhatsApp, SMS y email, con seguimiento automatizado.</p>
+                </div>
+                
+                <div class="bg-light p-8 rounded-xl" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-accent bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="globe" class="text-accent"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Agente web</h3>
+                    <p class="text-gray-600">Capta visitantes, califica leads y convierte conversaciones en citas confirmadas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casos Section -->
+    <section id="casos" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Diseñado para clínicas y negocios con alta demanda</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-accent bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="heart" class="text-accent"></i>
+                    </div>
+                    <h3 class="font-semibold mb-3">Clínicas dentales</h3>
+                    <p class="text-gray-600">Recordatorios, pre-evaluación y agenda automática sin esfuerzo.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-accent bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="smile" class="text-accent"></i>
+                    </div>
+                    <h3 class="font-semibold mb-3">Estética & dermatología</h3>
+                    <p class="text-gray-600">Captura desde Instagram/landing y cierre por WhatsApp.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-accent bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="activity" class="text-accent"></i>
+                    </div>
+                    <h3 class="font-semibold mb-3">Fisioterapia & bienestar</h3>
+                    <p class="text-gray-600">Reprogramaciones sin llamadas perdidas y recordatorios automáticos.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-accent bg-opacity-10 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i data-feather="book" class="text-accent"></i>
+                    </div>
+                    <h3 class="font-semibold mb-3">Consultorías & academias</h3>
+                    <p class="text-gray-600">Calificación de leads y pagos/reservas guiados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ahorro Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Más citas, menos costes</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 mb-16">
+                <div data-aos="fade-right">
+                    <div class="bg-red-50 p-6 rounded-xl mb-6">
+                        <h3 class="font-bold text-lg mb-4 flex items-center">
+                            <span class="bg-red-100 p-2 rounded-full mr-3">
+                                <i data-feather="x" class="text-red-500"></i>
+                            </span>
+                            Antes
+                        </h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <i data-feather="x" class="text-red-500 mr-2 mt-1"></i>
+                                <span>Llamadas perdidas y oportunidades desperdiciadas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="x" class="text-red-500 mr-2 mt-1"></i>
+                                <span>Retrasos en respuesta que enfrían leads</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="x" class="text-red-500 mr-2 mt-1"></i>
+                                <span>Equipo sobrecargado con tareas repetitivas</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <div class="bg-green-50 p-6 rounded-xl">
+                        <h3 class="font-bold text-lg mb-4 flex items-center">
+                            <span class="bg-green-100 p-2 rounded-full mr-3">
+                                <i data-feather="check" class="text-green-500"></i>
+                            </span>
+                            Después con Seldsim
+                        </h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Respuesta inmediata las 24 horas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Seguimiento automático sin intervención</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Más ventas con menos esfuerzo</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-accent text-white p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-3xl font-bold mb-3">$2,400</div>
+                    <h3 class="font-semibold mb-2">Ahorro mensual estimado</h3>
+                    <p class="text-accent-200">En costes operativos</p>
+                </div>
+                
+                <div class="bg-primary text-white p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-3xl font-bold mb-3">+45</div>
+                    <h3 class="font-semibold mb-2">Citas generadas</h3>
+                    <p class="text-gray-300">Promedio por mes</p>
+                </div>
+                
+                <div class="bg-white border border-light p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-3xl font-bold mb-3">$12</div>
+                    <h3 class="font-semibold mb-2">Costo por cita</h3>
+                    <p class="text-gray-600">Inversión optimizada</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso Section -->
+    <section id="proceso" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">De cero a agente en 7 días</h2>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <span class="text-2xl font-bold text-accent">1</span>
+                    </div>
+                    <h3 class="font-bold mb-3">Diagnóstico</h3>
+                    <p class="text-gray-600">Entendemos tu flujo y puntos de fuga.</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <span class="text-2xl font-bold text-accent">2</span>
+                    </div>
+                    <h3 class="font-bold mb-3">Diseño del guion</h3>
+                    <p class="text-gray-600">FAQs, objeciones y agenda.</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <span class="text-2xl font-bold text-accent">3</span>
+                    </div>
+                    <h3 class="font-bold mb-3">Integración</h3>
+                    <p class="text-gray-600">Teléfono, WhatsApp y web + CRM/calendario.</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <span class="text-2xl font-bold text-accent">4</span>
+                    </div>
+                    <h3 class="font-bold mb-3">Optimización</h3>
+                    <p class="text-gray-600">Medimos, ajustamos y escalamos.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-16" data-aos="fade-up">
+                <a href="#contacto" class="bg-accent text-white px-8 py-3 rounded-full font-medium hover:bg-opacity-90 transition inline-block">Quiero mi demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integraciones Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Se conecta con tus herramientas</h2>
+            
+            <div class="flex flex-wrap justify-center gap-8 md:gap-12">
+                <div class="w-24 h-24 bg-light rounded-xl flex items-center justify-center" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Google_Calendar_icon_%282020%29.svg/1200px-Google_Calendar_icon_%282020%29.svg.png" alt="Google Calendar" class="h-12">
+                </div>
+                <div class="w-24 h-24 bg-light rounded-xl flex items-center justify-center" data-aos="fade-up" data-aos-delay="150">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Calendly_logo.svg/1200px-Calendly_logo.svg.png" alt="Calendly" class="h-8">
+                </div>
+                <div class="w-24 h-24 bg-light rounded-xl flex items-center justify-center" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1200px-WhatsApp.svg.png" alt="WhatsApp" class="h-12">
+                </div>
+                <div class="w-24 h-24 bg-light rounded-xl flex items-center justify-center" data-aos="fade-up" data-aos-delay="250">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Twilio-logo-red.svg/1200px-Twilio-logo-red.svg.png" alt="Twilio" class="h-8">
+                </div>
+                <div class="w-24 h-24 bg-light rounded-xl flex items-center justify-center" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Meta_Platforms_Inc._logo.svg/1200px-Meta_Platforms_Inc._logo.svg.png" alt="Meta" class="h-8">
+                </div>
+                <div class="w-24 h-24 bg-light rounded-xl flex items-center justify-center" data-aos="fade-up" data-aos-delay="350">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/HubSpot_Logo.svg/1200px-HubSpot_Logo.svg.png" alt="HubSpot" class="h-8">
+                </div>
+                <div class="w-24 h-24 bg-light rounded-xl flex items-center justify-center" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Notion_app_logo.png/1200px-Notion_app_logo.png" alt="Notion" class="h-8">
+                </div>
+                <div class="w-24 h-24 bg-light rounded-xl flex items-center justify-center" data-aos="fade-up" data-aos-delay="450">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Zapier_logo.png/1200px-Zapier_logo.png" alt="Zapier" class="h-8">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planes Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Planes simples, enfoque en resultados</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="border border-light rounded-xl p-8" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="font-bold text-xl mb-4">Start</h3>
+                    <div class="text-3xl font-bold mb-6">$299<span class="text-lg font-normal text-gray-500">/mes</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>1 canal de comunicación</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Guion base</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Soporte estándar</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="block w-full bg-light text-primary text-center py-3 rounded-full font-medium hover:bg-opacity-80 transition">Agendar demo</a>
+                </div>
+                
+                <div class="border border-accent rounded-xl p-8 relative" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute top-0 right-0 bg-accent text-white px-4 py-1 rounded-bl-xl rounded-tr-xl text-sm font-medium">Popular</div>
+                    <h3 class="font-bold text-xl mb-4">Growth</h3>
+                    <div class="text-3xl font-bold mb-6">$599<span class="text-lg font-normal text-gray-500">/mes</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Multicanal (hasta 3)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Personalización avanzada</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Reportes mensuales</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Soporte prioritario</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="block w-full bg-accent text-white text-center py-3 rounded-full font-medium hover:bg-opacity-90 transition">Agendar demo</a>
+                </div>
+                
+                <div class="border border-light rounded-xl p-8" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="font-bold text-xl mb-4">Pro</h3>
+                    <div class="text-3xl font-bold mb-6">Personalizado</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Integraciones a medida</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>SLA garantizado</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Optimización continua</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-accent mr-2 mt-1"></i>
+                            <span>Gerente de cuenta</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="block w-full bg-light text-primary text-center py-3 rounded-full font-medium hover:bg-opacity-80 transition">Agendar demo</a>
+                </div>
+            </div>
+            
+            <p class="text-center text-gray-500 mt-8">* Los planes se cotizan tras diagnóstico. Sin ataduras.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-light">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Preguntas frecuentes</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="font-bold mb-3 flex items-center justify-between">
+                        <span>¿Reemplaza a mi recepcionista?</span>
+                        <i data-feather="chevron-down" class="text-accent"></i>
+                    </h3>
+                    <p class="text-gray-600">No. Libera su tiempo de tareas repetitivas para que pueda enfocarse en lo que realmente importa: la atención personalizada.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="font-bold mb-3 flex items-center justify-between">
+                        <span>¿Cumple con normativas de privacidad?</span>
+                        <i data-feather="chevron-down" class="text-accent"></i>
+                    </h3>
+                    <p class="text-gray-600">Sí, seguimos las mejores prácticas de seguridad y mantenemos registros auditables de todas las interacciones.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="font-bold mb-3 flex items-center justify-between">
+                        <span>¿Cuánto tarda en estar listo?</span>
+                        <i data-feather="chevron-down" class="text-accent"></i>
+                    </h3>
+                    <p class="text-gray-600">De 7 a 15 días según la complejidad de tu flujo y las integraciones requeridas.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="font-bold mb-3 flex items-center justify-between">
+                        <span>¿Qué necesito para empezar?</span>
+                        <i data-feather="chevron-down" class="text-accent"></i>
+                    </h3>
+                    <p class="text-gray-600">Acceso a tu agenda/CRM y un listado de las preguntas frecuentes que recibes. Nos encargamos del resto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">Te llenamos la agenda sin que tu recepcionista se vuelva loca.</h2>
+                <p class="text-xl mb-10" data-aos="fade-up" data-aos-delay="100">Agenda una demo personalizada y descubre cómo podemos transformar tu atención al cliente.</p>
+                
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <a href="#" class="bg-accent text-white px-8 py-3 rounded-full font-medium hover:bg-opacity-90 transition inline-block">Agendar demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">Seldsim</div>
+                    <p class="text-gray-300">Agentes virtuales que atienden, convierten y agendan por ti. 24/7.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contacto</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2"></i>
+                            <span>contact@seldsim.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2"></i>
+                            <span>+34 674 859 730</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="map-pin" class="mr-2"></i>
+                            <span>Valencia, España</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-accent transition">Aviso legal</a></li>
+                        <li><a href="#" class="hover:text-accent transition">Política de privacidad</a></li>
+                        <li><a href="#" class="hover:text-accent transition">Términos de servicio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Síguenos</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-accent transition">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                        <a href="#" class="hover:text-accent transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-primary-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 Seldsim. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile CTA -->
+    <div class="md:hidden fixed bottom-6 right-6 z-50">
+        <a href="#contacto" class="bg-accent text-white p-4 rounded-full shadow-lg flex items-center justify-center">
+            <i data-feather="calendar"></i>
+        </a>
+    </div>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
